@@ -65,7 +65,7 @@ dotnet build src/AESTextCryptor.sln -c Release
 dotnet test src/AESTextCryptor.sln -c Release
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting,
+- Single target framework `net11.0-windows` in both projects, no multi-targeting,
   `RuntimeIdentifiers` `win-x64`.
 - All build properties live directly in the two `.vbproj` files and are duplicated there. There is
   **no** `Directory.Build.props` in this repository.

@@ -2,7 +2,7 @@
 
     <PropertyGroup>
         <OutputType>Library</OutputType>
-        <TargetFramework>net10.0-windows</TargetFramework>
+        <TargetFramework>net11.0-windows</TargetFramework>
         <!-- The project under test is a Windows Forms executable, so the test project needs the same
              framework flavour to reference it. -->
         <UseWindowsForms>true</UseWindowsForms>
