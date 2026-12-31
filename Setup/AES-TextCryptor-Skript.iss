@@ -5,7 +5,7 @@
 #define MyAppVersion "1.0.9.0"
 #define MyAppPublisher "Hämmer Electronics"
 #define MyAppURL "http://www.softwareload24.de.tl"
-#define MyAppExeName "AES-TextCryptor.exe"
+#define MyAppExeName "AESTextCryptor.exe"
 
 [Setup]
 ; NOTE: The value of AppId uniquely identifies this application.
